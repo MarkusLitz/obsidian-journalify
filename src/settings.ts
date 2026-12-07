@@ -23,7 +23,7 @@ export class JournalifySettingTab extends PluginSettingTab {
 	constructor(app: App, plugin: JournalifyPlugin) {
 		super(app, plugin);
 		this.plugin = plugin;
-		this.icon = "book-open";
+		this.icon = "notebook-pen";
 	}
 
 	private getActiveProfile(): JournalProfile {

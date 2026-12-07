@@ -42,7 +42,7 @@ export default class JournalifyPlugin extends Plugin {
 			(leaf: WorkspaceLeaf) => new JournalifyInspectorView(leaf, this)
 		);
 
-		this.addRibbonIcon("book-open", "Journalify", () => {
+		this.addRibbonIcon("notebook-pen", "Journalify", () => {
 			void this.activateMainView();
 		});
 

@@ -55,7 +55,7 @@ export class JournalifyMainView extends ItemView {
 	}
 
 	getIcon(): string {
-		return "book-open";
+		return "notebook-pen";
 	}
 
 	async onOpen(): Promise<void> {
@@ -173,7 +173,7 @@ export class JournalifyMainView extends ItemView {
 
 		const brandGroup = topbar.createDiv({ cls: "journalify-topbar-left" });
 		const brandIcon = brandGroup.createSpan({ cls: "journalify-brand-icon" });
-		setIcon(brandIcon, "book-open");
+		setIcon(brandIcon, "notebook-pen");
 
 		if (settings.profiles.length > 1) {
 			const profSelect = brandGroup.createEl("select", {
