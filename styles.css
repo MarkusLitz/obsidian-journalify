@@ -307,7 +307,7 @@
 	padding: 24px 24px 56px;
 }
 
-.journalify-inspector-host {
+.journalify-root .journalify-inspector-host {
 	width: 310px;
 	flex-shrink: 0;
 	border-left: 1px solid var(--jf-border);
